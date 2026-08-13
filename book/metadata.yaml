@@ -1,0 +1,31 @@
+---
+title:
+  - type: main
+    text: "Lacan"
+  - type: subtitle
+    text: "Uma leitura por conceitos"
+creator:
+  - role: author
+    text: "Leandro"
+  - role: editor
+    text: "Leandro"
+contributor:
+  - role: other
+    text: "Claude (Anthropic) — interlocutor e redator"
+belongs-to-collection: "Teoria Psicanalítica — Estudo Sistemático"
+group-position: 1
+identifier:
+  - scheme: UUID
+    text: "urn:uuid:PLACEHOLDER-GERADO-NO-BUILD"
+language: pt-BR
+date: "2026"
+subject:
+  - "Psicanálise"
+  - "Jacques Lacan"
+  - "Teoria psicanalítica"
+description: |
+  Volume I da série. Leitura de Jacques Lacan organizada por conceitos,
+  cada um ancorado no texto que o produz. Estudo independente, não clínico.
+  Uso pessoal — contém citação direta de obra sob direito autoral.
+rights: "Uso pessoal. Citações de terceiros permanecem sob seus respectivos direitos."
+...

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="Georgia, 'Times New Roman', serif">
+  <rect width="800" height="640" fill="#ffffff"/>
+  <defs>
+    <marker id="seta" markerWidth="13" markerHeight="13" refX="9" refY="5"
+            orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/>
+    </marker>
+  </defs>
+
+  <!-- EIXO SIMBÓLICO Es -> A : por baixo -->
+  <line x1="140" y1="190" x2="372" y2="315" stroke="#4a4a4a" stroke-width="2.5" stroke-dasharray="3 6"/>
+  <line x1="428" y1="345" x2="655" y2="452" stroke="#9a9a9a" stroke-width="2.5" stroke-dasharray="3 6" marker-end="url(#seta)"/>
+
+  <!-- EIXO IMAGINÁRIO a' - a : linha cheia por cima = o muro -->
+  <line x1="140" y1="452" x2="660" y2="190" stroke="#1a1a1a" stroke-width="3"/>
+  <circle cx="400" cy="331" r="13" fill="#ffffff"/>
+  <line x1="150" y1="447" x2="650" y2="195" stroke="#1a1a1a" stroke-width="3"/>
+
+  <!-- Es -->
+  <g text-anchor="middle">
+    <text x="140" y="135" font-size="17" fill="#1a1a1a">sujeito</text>
+    <text x="140" y="115" font-size="13" font-style="italic" fill="#888">le sujet</text>
+    <text x="140" y="180" font-size="36" font-style="italic" fill="#1a1a1a">Es</text>
+  </g>
+  <!-- a -->
+  <g text-anchor="middle">
+    <text x="660" y="135" font-size="17" fill="#1a1a1a">outro</text>
+    <text x="660" y="115" font-size="13" font-style="italic" fill="#888">l&#8217;autre &#183; o semelhante</text>
+    <text x="660" y="180" font-size="36" font-style="italic" fill="#1a1a1a">a</text>
+  </g>
+  <!-- a' -->
+  <g text-anchor="middle">
+    <text x="140" y="500" font-size="36" font-style="italic" fill="#1a1a1a">a&#8242;</text>
+    <text x="140" y="530" font-size="17" fill="#1a1a1a">eu</text>
+    <text x="140" y="550" font-size="13" font-style="italic" fill="#888">le moi</text>
+  </g>
+  <!-- A -->
+  <g text-anchor="middle">
+    <text x="660" y="500" font-size="36" fill="#1a1a1a">A</text>
+    <text x="660" y="530" font-size="17" fill="#1a1a1a">Outro</text>
+    <text x="660" y="550" font-size="13" font-style="italic" fill="#888">le grand Autre</text>
+  </g>
+
+  <!-- rótulos dos eixos -->
+  <text x="475" y="248" font-size="15" font-style="italic" fill="#1a1a1a" text-anchor="middle" transform="rotate(-26.7 475 248)">eixo imaginário</text>
+  <text x="292" y="300" font-size="15" font-style="italic" fill="#6a6a6a" text-anchor="middle" transform="rotate(28.3 292 300)">eixo simbólico</text>
+
+  <!-- legenda -->
+  <text x="400" y="608" font-size="14.5" fill="#555" text-anchor="middle" font-style="italic">A palavra que vem do Autre chega ao sujeito interceptada</text>
+  <text x="400" y="628" font-size="14.5" fill="#555" text-anchor="middle" font-style="italic">pela rela&#231;&#227;o imagin&#225;ria a&#8242; &#8212; a, que se atravessa no caminho.</text>
+</svg>

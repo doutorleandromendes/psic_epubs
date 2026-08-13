@@ -1,0 +1,74 @@
+# Remissivas: sinônimos e formas em francês apontando para âncoras existentes.
+# Formato — termo: c-ancora
+moi: c-eu-como-objeto
+sujet: c-eu-como-objeto
+méconnaissance: c-eu-como-objeto
+desconhecimento: c-eu-como-objeto
+ego psychology: c-eu-como-objeto
+psicologia do ego: c-eu-como-objeto
+stade du miroir: c-estadio-do-espelho
+Wallon, Henri: c-estadio-do-espelho
+Köhler: c-estadio-do-espelho
+Le temps logique: c-estadio-do-espelho
+tempo lógico: c-estadio-do-espelho
+antecipação: c-estadio-do-espelho
+hâte: c-estadio-do-espelho
+transitivismo: c-agressividade-transitivismo
+agressividade: c-agressividade-transitivismo
+Agostinho: c-agressividade-transitivismo
+ambivalência: c-agressividade-transitivismo
+narcisismo: c-agressividade-transitivismo
+Es: c-esquema-l
+grande Autre: c-esquema-l
+eixo imaginário: c-esquema-l
+eixo simbólico: c-esquema-l
+Seminário II: c-esquema-l
+# --- Bloco II ---
+significante: c-inversao-do-signo
+significado: c-inversao-do-signo
+Saussure: c-inversao-do-signo
+signo: c-inversao-do-signo
+barra: c-inversao-do-signo
+S/s: c-inversao-do-signo
+metáfora: c-metafora-metonimia
+metonímia: c-metafora-metonimia
+Jakobson: c-metafora-metonimia
+condensação: c-metafora-metonimia
+deslocamento: c-metafora-metonimia
+sintoma: c-metafora-metonimia
+Booz: c-metafora-metonimia
+desejo: c-metafora-metonimia
+inconsciente estruturado como linguagem: c-inconsciente-linguagem
+extimidade: c-inconsciente-linguagem
+extimité: c-inconsciente-linguagem
+discurso do Autre: c-inconsciente-linguagem
+fala plena: c-fala-plena-vazia
+fala vazia: c-fala-plena-vazia
+Discurso de Roma: c-fala-plena-vazia
+Função e campo da fala: c-fala-plena-vazia
+Autre: c-grande-autre
+grande Outro: c-grande-autre
+tesouro dos significantes: c-grande-autre
+trésor du signifiant: c-grande-autre
+Autre barrado: c-grande-autre
+A barrado: c-grande-autre
+Hilflosigkeit: c-grande-autre
+desamparo: c-grande-autre
+Dor, Joël: c-grande-autre
+Laplanche: c-grande-autre
+mensagem enigmática: c-grande-autre
+primeiro Autre: c-grande-autre
+Desejo da Mãe: c-grande-autre
+vagabunda: c-grande-autre
+Irigaray: c-grande-autre
+significante-mestre: c-grande-autre
+que queres: c-grande-autre
+ponto de basta: c-ponto-de-basta
+point de capiton: c-ponto-de-basta
+capitonê: c-ponto-de-basta
+retroação: c-ponto-de-basta
+cadeia significante: c-cadeia-significante
+S1: c-cadeia-significante
+S2: c-cadeia-significante
+significante-mestre S1: c-cadeia-significante
+quatro discursos: c-cadeia-significante
