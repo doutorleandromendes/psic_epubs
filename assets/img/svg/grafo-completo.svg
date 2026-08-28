@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 660" font-family="Georgia, 'Times New Roman', serif">
+  <rect width="560" height="660" fill="#ffffff"/>
+  <defs>
+    <marker id="a" markerWidth="11" markerHeight="11" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L9,5 L0,10 z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+
+  <!-- ============================================================
+       Grafo completo do desejo (Subversão do sujeito).
+       Dois andares, quatro nós:
+         inferior:  s(A) [E]   A [D]
+         superior:  S(Ⱥ) [E]   $◇D [D]
+       Duas ferraduras retroativas; vetor pulsional no topo.
+       ============================================================ -->
+
+  <!--  FERRADURA INFERIOR (vetor da fala/demanda): entra baixo-esq,
+             sobe por s(A) e A, retorna  -->
+  <path d="M 60 560 C 90 470, 140 460, 175 470"
+        fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+  <path d="M 175 470 C 250 490, 300 490, 375 470"
+        fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+  <path d="M 375 470 C 430 460, 470 480, 500 560"
+        fill="none" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!--  FERRADURA SUPERIOR (vetor do desejo): entra por baixo-esq do andar,
+             sobe por S(Ⱥ) e $◇D  -->
+  <path d="M 40 470 C 70 320, 120 260, 175 250"
+        fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+  <path d="M 175 250 C 250 270, 300 270, 375 250"
+        fill="none" stroke="#1a1a1a" stroke-width="1.6"/>
+  <path d="M 375 250 C 450 260, 500 330, 515 470"
+        fill="none" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!--  VETOR PULSIONAL no topo (arco que fecha o andar superior)  -->
+  <path d="M 375 224 C 340 120, 210 120, 175 224"
+        fill="none" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!--  VETORES VERTICAIS ligando os andares (a castração / o desejo descendo)  -->
+  <line x1="175" y1="276" x2="175" y2="444" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#a)"/>
+  <line x1="375" y1="444" x2="375" y2="276" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!--  VETOR INTERMEDIÁRIO $◇a (fantasma), atravessando o meio  -->
+  <line x1="360" y1="360" x2="200" y2="360" stroke="#8a1a1a" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  <text x="280" y="350" font-size="15" fill="#8a1a1a" text-anchor="middle">$ &#9674; a</text>
+  <text x="280" y="384" font-size="10" fill="#b06a6a" text-anchor="middle" font-style="italic">o fantasma</text>
+
+  <!-- ============ os quatro nós ============ -->
+  <!-- s(A) inferior esquerdo -->
+  <circle cx="175" cy="470" r="27" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="175" y="476" font-size="17" fill="#1a1a1a" text-anchor="middle" font-style="italic">s(A)</text>
+
+  <!-- A inferior direito -->
+  <circle cx="375" cy="470" r="27" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="375" y="476" font-size="18" fill="#1a1a1a" text-anchor="middle">A</text>
+
+  <!-- S(Ⱥ) superior esquerdo -->
+  <circle cx="175" cy="250" r="27" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="175" y="256" font-size="15" fill="#1a1a1a" text-anchor="middle">S(<tspan font-style="italic">A&#824;</tspan>)</text>
+
+  <!-- $◇D superior direito -->
+  <circle cx="375" cy="250" r="27" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.8"/>
+  <text x="375" y="256" font-size="14" fill="#1a1a1a" text-anchor="middle">$&#9674;D</text>
+
+  <!-- ============ glosas dos nós (fora dos círculos) ============ -->
+  <text x="150" y="540" font-size="10.5" fill="#888" text-anchor="middle" font-style="italic">significação · ponto de basta</text>
+  <text x="400" y="540" font-size="10.5" fill="#888" text-anchor="middle" font-style="italic">o Autre (tesouro do signif.)</text>
+  <text x="150" y="212" font-size="10.5" fill="#888" text-anchor="middle" font-style="italic">signif. da falta no Autre</text>
+  <text x="405" y="212" font-size="10.5" fill="#888" text-anchor="middle" font-style="italic">pulsão (sujeito / demanda)</text>
+
+  <!-- Che vuoi? no topo -->
+  <text x="275" y="80" font-size="20" font-style="italic" fill="#1a1a1a" text-anchor="middle">Che vuoi?</text>
+
+  <!-- legenda inferior -->
+  <text x="280" y="600" font-size="12.5" fill="#555" text-anchor="middle" font-style="italic">Os dois andares: embaixo, o piso do sentido (s(A)) e do Autre (A);</text>
+  <text x="280" y="618" font-size="12.5" fill="#555" text-anchor="middle" font-style="italic">em cima, o significante da falta no Autre S(A&#824;) e a pulsão $&#9674;D.</text>
+  <text x="280" y="636" font-size="12.5" fill="#555" text-anchor="middle" font-style="italic">Atravessando o meio, o fantasma $&#9674;a — resposta ao Che vuoi?.</text>
+</svg>
